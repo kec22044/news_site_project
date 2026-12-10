@@ -45,7 +45,11 @@ sup { font-size: 0.65em; line-height: 0; }
 footer { border-top: 3px double #1a1a1a; text-align: center; padding: 20px 0; font-family: Arial, sans-serif; font-size: 0.8rem; color: #666; margin-top: 30px; }
 
 @media (max-width: 800px) {
-  .top-story, .story-grid { grid-template-columns: 1fr; }
+  .top-story { grid-template-columns: 1fr; }
   .masthead h1 { font-size: 2.2rem; }
 }
 
+/* Only stack the extra stories into one column on phones */
+@media (max-width: 600px) {
+  .story-grid { grid-template-columns: 1fr; }
+}

@@ -73,3 +73,13 @@ main img.inline-image {
   margin: 4px 0 10px 16px;
 }
 article::after { content: ""; display: block; clear: both; }
+
+/* Learning Outcomes drop-down */
+.outcomes { border: 1px solid #ccc; background: #fff; margin-top: 18px; }
+.outcomes summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; font-family: Arial, sans-serif; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+.outcomes summary:hover { color: #b30000; }
+.outcomes summary::-webkit-details-marker { display: none; }
+.outcomes summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: #b30000; }
+.outcomes[open] summary::after { content: "\2212"; }
+.outcomes ul { margin: 0 14px 12px 36px; }
+.outcomes li { margin-bottom: 6px; }
